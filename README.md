@@ -1,16 +1,27 @@
-## Hi there 👋
+## Hi, I'm Monie 👋
 
-<!--
-**mon1ee/mon1ee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I like building small Python tools, microcontroller projects and user interfaces.
 
-Here are some ideas to get you started:
+## Currently working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Voice assistant for PC** (Python): a Jarvis-style helper that reacts to voice commands, with commands users can add themselves.
+- **ESP32 pocket companion**: a small device with a button, display and a menu with short messages.
+- **MyPhoneShell** (C++ / Qt / QML): an experimental phone interface prototype, planned for a Linux phone.
+
+## Learning
+
+- Python
+- C++ and Qt/QML
+- Electronics basics and ESP32
+- Linux
+
+## Tools I use
+
+Python · C++ · Qt/QML · CMake · Git · VS Code · ESP32 · Wokwi
+
+## Coming soon
+
+My first finished projects will appear in pinned repositories as soon as they have a clear README and a working demo.
+
+## Contact
+Mail: monie.dev@proton.me
